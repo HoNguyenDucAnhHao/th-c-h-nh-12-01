@@ -1,0 +1,51 @@
+node_modules/
+package-lock.json
+*.log
+npm-debug.log*
+
+# Windows system files
+ntuser.*
+NTUSER.*
+*.ini
+*.lnk
+*.LOG*
+*.blf
+*.regtrans-ms
+*.aux
+*.lof
+*.lot
+*.toc
+*.crdownload
+*.url
+
+# Windows folders
+Application Data/
+AppData/
+Cookies/
+Local Settings/
+My Documents/
+NetHood/
+PrintHood/
+Recent/
+SendTo/
+Start Menu/
+Templates/
+Contacts/
+Desktop/
+Documents/
+Downloads/
+Favorites/
+Links/
+Music/
+OneDrive/
+Pictures/
+Saved Games/
+Searches/
+Videos/
+ansel/
+source/
+
+# Keep only project files
+!index.js
+!package.json
+!public/
